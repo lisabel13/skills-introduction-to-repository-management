@@ -24,5 +24,7 @@ since it contains student information. If you discover a security vulnerability,
 
 ## Thank You
 
+Please include as much relevant technical detail as possible without exposing sensitive student information.
+
 Your help in keeping our school's digital resources secure is greatly appreciated!
 Responsible disclosure of security vulnerabilities helps protect our entire school community.
